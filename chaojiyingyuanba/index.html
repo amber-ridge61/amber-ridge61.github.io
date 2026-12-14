@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超级影院_超级影院在线选座购票_IMAX激光影厅会员优惠</title>
+<meta name="description" content="超级影院品牌官网，提供IMAX激光影厅、杜比全景声、在线选座购票、会员专属优惠与私人包场服务，覆盖多城影城，打造沉浸式观影体验。">
+<meta name="keywords" content="超级影院,IMAX激光影厅,在线选座购票,超级影院会员,杜比全景声,私人包场">
+<meta name="author" content="超级影院">
+<meta property="og:title" content="超级影院_超级影院在线选座购票_IMAX激光影厅会员优惠">
+<meta property="og:description" content="超级影院以IMAX激光影厅、杜比全景声与专属会员权益，提供在线选座购票、私人包场与主题影厅体验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.chaoji-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.chaoji-cinema.example/#org",
+      "name": "超级影院",
+      "alternateName": "Super Cinema",
+      "description": "超级影院是专注沉浸式观影体验的连锁影城品牌，提供IMAX激光影厅、杜比全景声影厅、在线选座购票与会员专属权益。",
+      "foundingDate": "2012",
+      "areaServed": "中国大陆主要城市",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-400-820-2012",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.chaoji-cinema.example/#website",
+      "url": "https://www.chaoji-cinema.example/",
+      "name": "超级影院",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.chaoji-cinema.example/#org" }
+    },
+    {
+      "@type": "MovieTheater",
+      "@id": "https://www.chaoji-cinema.example/#theater",
+      "name": "超级影院",
+      "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+      "priceRange": "¥39-¥189",
+      "openingHours": "Mo-Su 09:00-24:00",
+      "telephone": "+86-400-820-2012",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "上海",
+        "streetAddress": "中央大道88号超级影院旗舰中心"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.chaoji-cinema.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "超级影院的IMAX激光影厅和普通影厅有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IMAX激光影厅采用4K激光放映与专属银幕比例，画面亮度、对比度与细节层次更高，配合12.1声道音响系统，能带来更接近实景的沉浸感。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在线选座购票后如何取票与退改？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在线选座购票成功后，可凭取票码在影城自助机取票，也可直接出示电子影票入场。开场前30分钟可在订单页申请退改，遵循平台票务规则。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "超级影院会员有哪些专属优惠？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会员可享观影折扣、每月免费爆米花券、生日双人影票、优先选座与积分兑换周边等权益，金卡及以上会员还可预约私人包场。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1b1f4b;
+  --brand-2:#e2503f;
+  --brand-3:#3f6bd8;
+  --gold:#d9a441;
+  --ink:#1c1e2b;
+  --muted:#5b6076;
+  --line:#e3e6f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,31,75,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-3);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(27,31,75,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:#fff;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-2),var(--gold));
+  display:grid;place-items:center;font-size:.9rem;color:#fff;font-weight:800;
+  box-shadow:0 4px 14px rgba(226,80,63,.45);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.22);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  color:rgba(255,255,255,.86);padding:.45rem .7rem;border-radius:9px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.nav a:focus-visible{outline-color:var(--gold)}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  border-radius:999px;padding:.3rem .35rem .3rem .85rem;
+}
+.search-box input{
+  background:transparent;border:0;color:#fff;font-size:.9rem;width:9.5rem;padding:.25rem 0;
+}
+.search-box input::placeholder{color:rgba(255,255,255,.6)}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:transform .18s,filter .18s;
+}
+.search-box button:hover{filter:brightness(1.1);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(18,20,48,.92) 8%,rgba(27,31,75,.72) 48%,rgba(226,80,63,.55) 100%),
+    url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;
+  padding:5.5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:60px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.eyebrow .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,164,65,.25)}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.22;margin:.2rem 0 1rem;font-weight:800;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:rgba(255,255,255,.9);font-size:1.02rem;max-width:39rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:12px;padding:.78rem 1.4rem;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 10px 24px rgba(226,80,63,.38)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(226,80,63,.5)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.72)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(8px);
+  box-shadow:0 18px 40px rgba(0,0,0,.28);
+}
+.hero-card h3{margin:.1rem 0 .8rem;font-size:1.05rem;color:#fff}
+.screen-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.screen-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  background:rgba(255,255,255,.08);border-radius:11px;padding:.6rem .8rem;font-size:.9rem;
+}
+.screen-list .tag{font-size:.75rem;color:#1c1e2b;background:var(--gold);border-radius:999px;padding:.1rem .55rem;font-weight:700}
+
+/* Sections */
+section{padding:4rem 0}
+.sec-head{max-width:52rem;margin-bottom:2.2rem}
+.sec-head .kicker{
+  color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:.14em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.3;margin:.35rem 0 .8rem;font-weight:800}
+.sec-head p{color:var(--muted);margin:0;font-size:1rem}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700}
+
+/* Filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.filter-bar .hint{font-size:.86rem;color:var(--muted);margin-right:.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,31,75,.25)}
+.result-count{font-size:.85rem;color:var(--muted);margin-left:auto}
+
+/* Cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd6ec}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe3ee}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(27,31,75,.86);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.badge.hot{background:var(--brand-2)}
+.badge.new{background:var(--brand-3)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.meta{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.meta span{display:inline-flex;align-items:center;gap:.28rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.34rem .75rem;font-size:.83rem;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn.liked{background:rgba(226,80,63,.1);border-color:var(--brand-2);color:var(--brand-2);font-weight:700}
+.icon-btn.saved{background:rgba(63,107,216,.1);border-color:var(--brand-3);color:var(--brand-3);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;font-size:.95rem;
+}
+
+/* Feature strip */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand-3);box-shadow:var(--shadow)}
+.feature .num{font-size:1.7rem;font-weight:800;color:var(--brand-3);line-height:1}
+.feature .num small{font-size:.8rem;color:var(--muted);font-weight:600}
+.feature p{color:var(--muted);font-size:.92rem;margin:.6rem 0 0}
+
+/* Tech / experience */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split-text ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.split-text li{
+  position:relative;padding-left:1.6rem;color:var(--muted);font-size:.95rem;
+}
+.split-text li::before{
+  content:"▍";position:absolute;left:0;top:0;color:var(--brand-2);font-size:.9rem;
+}
+
+/* Timeline / news */
+.timeline{display:grid;gap:1.1rem;border-left:2px solid var(--line);padding-left:1.4rem;margin-left:.4rem}
+.timeline-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.95rem;top:1.35rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(226,80,63,.16);
+}
+.timeline-item time{font-size:.8rem;color:var(--brand-3);font-weight:700;letter-spacing:.03em}
+.timeline-item h3{margin:.35rem 0 .35rem;font-size:1.03rem}
+.timeline-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Membership */
+.member{
+  background:linear-gradient(120deg,var(--brand) 0%,#2b3170 62%,#3c2a52 100%);
+  color:#fff;border-radius:24px;padding:2.4rem;position:relative;overflow:hidden;
+}
+.member::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,164,65,.45),transparent 70%);
+}
+.member-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.6rem;position:relative;z-index:2}
+.member-tier{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:1.25rem;
+}
+.member-tier h3{color:#fff;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center}
+.member-tier .price{font-size:.82rem;color:var(--gold);font-weight:700}
+.member-tier p{color:rgba(255,255,255,.82);font-size:.9rem;margin:.5rem 0 0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .sign{color:var(--brand-3);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.2rem 1.15rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* Contact / CTA */
+.cta-band{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.contact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem;font-size:.95rem;color:var(--muted)}
+.contact-list b{color:var(--ink)}
+.inline-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.inline-form input{
+  flex:1 1 12rem;min-width:0;border:1px solid var(--line);border-radius:11px;
+  padding:.7rem .9rem;font-size:.94rem;background:#fbfcff;color:var(--ink);
+}
+.inline-form input:focus{border-color:var(--brand-3);outline:2px solid rgba(63,107,216,.25);outline-offset:1px}
+.form-msg{font-size:.86rem;color:var(--brand-3);margin-top:.6rem;min-height:1.2rem}
+
+/* Footer */
+.site-footer{background:#161936;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:rgba(255,255,255,.72)}
+.site-footer a:hover{color:var(--gold);text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;
+}
+
+/* Back to top & toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(27,31,75,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#161936;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .member-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split-text{padding-top:.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:rgba(255,255,255,.06);border-radius:14px;padding:.5rem;margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-box{margin:0;width:100%;order:3}
+  .search-box input{width:100%;flex:1 1 auto}
+  .header-inner{gap:.6rem}
+  section{padding:3rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .member-grid{grid-template-columns:1fr}
+  .member{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:4rem 0 3.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.2rem}
+  .cta-band{padding:1.5rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats{border-top:0;padding-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="超级影院 首页">
+      <span class="logo-mark" aria-hidden="true">超</span>超级影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#programs">正在热映</a>
+      <a href="#halls">影厅技术</a>
+      <a href="#perks">会员权益</a>
+      <a href="#news">影讯动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#visit">到店体验</a>
+      <form class="search-box" id="searchForm" role="search" aria-label="搜索影讯">
+        <input id="searchInput" type="search" placeholder="搜索影讯或影厅" aria-label="搜索影讯或影厅">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>沉浸式观影品牌</span>
+        <h1>超级影院，把银幕变成<em>值得专程前往</em>的现场</h1>
+        <p>从IMAX激光影厅到杜比全景声，超级影院用放映技术、座椅工程与声音设计重建观影现场。在线选座购票、会员专属优惠、私人包场与主题影厅，一次说完你想要的每一次入场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看正在热映</a>
+          <a class="btn btn-ghost" href="#visit">查找影城信息</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong><span>城市在营影城</span></div>
+          <div><strong>96</strong><span>覆盖影厅数量</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="影厅推荐">
+        <h3>本季主推影厅</h3>
+        <ul class="screen-list">
+          <li><span>IMAX激光影厅 · 1号厅</span><span class="tag">4K激光</span></li>
+          <li><span>杜比全景声厅 · 5号厅</span><span class="tag">12.1声道</span></li>
+          <li><span>超级巨幕厅 · 7号厅</span><span class="tag">巨幕</span></li>
+          <li><span>主题私享厅 · 9号厅</span><span class="tag">可包场</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Now Showing</div>
+        <h2 id="programs-title">正在热映与近期影讯</h2>
+        <p>超级影院每日排映多轮，支持在线选座购票与实时余座查询。以下片单与影厅信息会随排片更新，点击标签可快速筛选你想看的类型。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选影讯">
+        <span class="hint">筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <span class="result-count" id="resultCount" aria-live="polite">共 4 条影讯</span>
+      </div>
+
+      <div class="grid grid-3" id="programGrid">
+        <article class="card" data-cat="科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="超级影院IMAX激光影厅中的科幻影片观影场景">
+            <span class="badge hot">热映推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>《星轨回廊》IMAX激光版</h3>
+            <p>深空叙事与实景特效结合，IMAX专属画幅段落占比超过六成，适合在超级影院激光影厅体验完整的亮度层次。</p>
+            <div class="meta"><span>片长 138 分钟</span><span>IMAX激光影厅</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="超级影院观影座位上观众专注观看剧情片的画面">
+            <span class="badge">口碑上扬</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜之后的路》</h3>
+            <p>一部以城市夜班工作者为主角的剧情长片，细腻的对白与自然光摄影，在杜比全景声影厅里更能听清环境层次。</p>
+            <div class="meta"><span>片长 121 分钟</span><span>杜比全景声厅</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">76</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="超级影院动画电影放映现场与彩色银幕画面">
+            <span class="badge new">亲子首选</span>
+          </div>
+          <div class="card-body">
+            <h3>《云上邮局》动画电影</h3>
+            <p>手绘质感与三维光影结合的动画作品，色彩浓而不刺，适合安排在周末上午场的亲子观影时段，配字幕放映。</p>
+            <div class="meta"><span>片长 96 分钟</span><span>超级巨幕厅</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">103</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="超级影院纪录影像放映与观众席暗场环境">
+            <span class="badge">特别展映</span>
+          </div>
+          <div class="card-body">
+            <h3>《天工 · 影像纪行》</h3>
+            <p>纪录影像与声音采样结合，记录手工艺人与城市空间的关系。放映后设十五分钟导演映后交流，需提前在影城预约。</p>
+            <div class="meta"><span>片长 110 分钟</span><span>主题私享厅</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">59</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="halls" aria-labelledby="halls-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Technology</div>
+        <h2 id="halls-title">影厅技术与观影体验</h2>
+        <p>超级影院把技术参数落成可感知的细节：画面的暗部层次、声音的方位精度、座椅的支撑角度，都是我们反复测试的项目。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">4K<small> 激光放映</small></div>
+          <h3>更稳的画面亮度</h3>
+          <p>激光光源长时间保持亮度一致性，2D与3D场次都能维持稳定的对比度，暗场戏不再糊成一片。</p>
+        </div>
+        <div class="feature">
+          <div class="num">12.1<small> 声道</small></div>
+          <h3>声音的方向感</h3>
+          <p>杜比全景声厅通过顶部与环绕扬声器构建三维声场，雨声、脚步声、人群声的定位更明确。</p>
+        </div>
+        <div class="feature">
+          <div class="num">0.9<small> 米排距</small></div>
+          <h3>坐姿不被打断</h3>
+          <p>加宽排距与倾角设计，前排起身不必侧身让位，长片观影时腿部空间更从容。</p>
+        </div>
+        <div class="feature">
+          <div class="num">180<small> 秒冷却</small></div>
+          <h3>场间快速换场</h3>
+          <p>标准化场间流程配合快速通风，让下一场观众入场时空气与座位都处于舒适状态。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="超级影院放映机组与影厅银幕的技术调试现场">
+        <div class="split-text">
+          <h3>把调校做在观众入场之前</h3>
+          <p>每一块银幕在启用前都经过色温、亮度均匀度与梯形校正的逐点检查；每一组音响都会在座位区完成现场声压测试，确保中区与边角座位听到的音量差控制在可接受范围。超级影院的做法朴素但有效：让技术退到幕后，把注意力还给电影本身。</p>
+          <ul>
+            <li>放映前72小时完成影片密钥与格式校验，避免临场卡顿。</li>
+            <li>影厅每日三次巡检，记录亮度、色温与声压数据。</li>
+            <li>3D眼镜按场次消毒并单独封装，取用区设专人引导。</li>
+            <li>巨幕与激光影厅的首排座椅可调倾角，缓解仰视疲劳。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="perks" aria-labelledby="perks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Membership</div>
+        <h2 id="perks-title">超级影院会员与包场服务</h2>
+        <p>会员体系的目标很直接：让常来的观众拿到更实在的优惠，也让有需要的团体拿到更省心的服务。在线选座购票、积分兑换、私人包场都在同一套账号里完成。</p>
+      </div>
+
+      <div class="member">
+        <h2 style="color:#fff;font-size:1.5rem">三档会员，按观影频率选择</h2>
+        <p style="color:rgba(255,255,255,.82);max-width:46rem;margin:.4rem 0 0">开卡即享影票折扣与商品券，等级随年度观影场次自动成长，权益在影城前台与线上购票页同步生效。</p>
+        <div class="member-grid">
+          <div class="member-tier">
+            <h3>轻享卡 <span class="price">自选开通</span></h3>
+            <p>影票9折、每月一张爆米花兑换券、线上优先选座、会员日加赠积分。适合每月观影一到两次的观众。</p>
+          </div>
+          <div class="member-tier">
+            <h3>金卡 <span class="price">年度升级</span></h3>
+            <p>影票8.2折、生日双人影票、IMAX场次免差价预约、周边折扣购、人工客服专线。适合影迷与常客。</p>
+          </div>
+          <div class="member-tier">
+            <h3>铂金卡 <span class="price">邀请制</span></h3>
+            <p>影票7.5折、私人包场预约优先权、专属影厅通道、限量海报与纪念票根邮寄、映后活动席位预留。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <div class="card-body">
+            <h3>私人包场与主题放映</h3>
+            <p>公司团建、生日观影、小型发布会都可以预约包场。超级影院提供从选片、场次、座椅布置到现场引导的一站式服务，主题私享厅可容纳三十至八十人，支持定制片头字幕与灯光氛围。包场预约建议提前七日确认档期，映前一天完成人数与饮品确认。</p>
+            <div class="meta"><span>预约周期 7 天</span><span>容纳 30-80 人</span><span>含现场引导</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>影迷社群与映后交流</h3>
+            <p>超级影院每月组织一次主题放映，聚焦修复经典、独立纪录与小众类型片。活动采用报名制，会员优先，现场设安静区与讨论区，映后交流不超过四十分钟，保证观影与交流都不被打断。社群成员可获得排片预告与早鸟购票提醒。</p>
+            <div class="meta"><span>每月 1 次</span><span>会员优先报名</span><span>含早鸟提醒</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Newsroom</div>
+        <h2 id="news-title">影讯动态与品牌资讯</h2>
+        <p>关于排片调整、影厅升级、活动招募与会员权益更新，这里会持续记录。信息以影城现场公告与购票页为准。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>三号激光影厅完成年度调校</h3>
+          <p>本轮调校更换了银幕边框密封件并重新校准亮度均匀度，暗场画面在还原测试中的可辨识细节进一步提升。调校完成后，三号厅在周末黄金场次优先安排IMAX激光版本影片。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>会员积分兑换季上线</h3>
+          <p>积分商城新增影城周边、爆米花升杯与双人套餐兑换，金卡及以上会员可用积分预约IMAX场次优先选座。兑换订单支持在影城前台与自助机同步核销。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>冬季片单公布与亲子场次安排</h3>
+          <p>冬季排片增加动画与纪录单元，每周六、周日上午设亲子场，场间拉开三十分钟以便带小朋友的观众从容入场。亲子场次在超级影院的购票页会单独标注。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-10-27">2026年10月27日</time>
+          <h3>无障碍观影服务升级</h3>
+          <p>影厅增设轮椅席位与语音引导提示，部分场次提供对白字幕设备。需要协助的观众可在到店前一小时联系客服或影城前台，我们会提前安排通道与座位。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">常见问题</h2>
+        <p>以下是观众在购票与到店过程中最常询问的问题，点击条目可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">超级影院的IMAX激光影厅和普通影厅有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>IMAX激光影厅使用4K激光放映与专属银幕比例，画面亮度和对比度更高，暗场细节更完整；音响采用12.1声道系统，声场定位更准确。若影片含专属画幅段落，画面纵向信息会更多，建议选座时优先中区偏后。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线选座购票后如何取票与退改？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>购票成功后订单页会生成取票码，可在影城自助机扫码取票，也可直接出示电子影票入场。退改按平台票务规则执行，通常开场前三十分钟可在订单页提交申请，已取票或特殊场次以页面提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员权益在线下和线上都生效吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>生效。会员等级与权益绑定同一账号，线上购票页会直接显示会员价，线下前台出示会员码或手机号即可核销权益。积分兑换的商品在自助机与前台的核销方式是同步的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">带孩子观影有什么建议场次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议选择周末上午的亲子场，场间缓冲更长、环境音相对温和，动画单元影片多安排在此类时段。超级影院部分场次提供对白字幕，方便听力不便或需要辅助的观众。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">包场需要提前多久预约，可以选片吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议提前七日确认档期，映前一天确认人数与饮品。可选片范围为当期在映影片与合法授权片源，主题私享厅支持定制片头字幕与灯光氛围，具体档期与报价以影城确认为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Visit</div>
+        <h2 id="visit-title">到店体验与影城信息</h2>
+        <p>超级影院旗舰中心位于城市中央大道，地铁与公交均可直达，地下停车场提供观影停车优惠。提前到达可在休息区完成取票与到场确认。</p>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h3>旗舰中心 · 影城信息</h3>
+          <ul class="contact-list">
+            <li><b>地址：</b>中央大道88号 超级影院旗舰中心 3-5 层</li>
+            <li><b>营业时间：</b>每日 09:00 - 24:00（末场结束离场）</li>
+            <li><b>交通：</b>地铁2号线中央大道站 B 口步行约 4 分钟，地下停车场观影可享 3 小时优惠</li>
+            <li><b>服务电话：</b>400-820-2012（每日 09:00 - 22:00）</li>
+          </ul>
+        </div>
+        <div>
+          <h3>订阅排片提醒</h3>
+          <p style="color:var(--muted);font-size:.93rem;margin:0 0 .9rem">留下联系方式，新片排片、会员日与映后活动开启时我们会提前通知。</p>
+          <form class="inline-form" id="subscribeForm" novalidate>
+            <label for="subEmail" class="sr-only" style="position:absolute;left:-999px">电子邮箱</label>
+            <input id="subEmail" type="email" placeholder="请输入电子邮箱" autocomplete="email">
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>超级影院</h4>
+        <p style="font-size:.9rem;margin:0">以IMAX激光影厅、杜比全景声与私人包场服务，持续为观众提供沉浸式观影体验。在线选座购票、会员权益与影讯动态一站查询。</p>
+      </div>
+      <div>
+        <h4>影城服务</h4>
+        <ul>
+          <li><a href="#programs">正在热映</a></li>
+          <li><a href="#halls">影厅技术</a></li>
+          <li><a href="#perks">会员与包场</a></li>
+          <li><a href="#visit">到店体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观众支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">影讯动态</a></li>
+          <li><a href="tel:4008202012">客服电话 400-820-2012</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与分享</h4>
+        <ul>
+          <li><a href="#programs">本周排片提醒</a></li>
+          <li><a href="#perks">会员日优惠</a></li>
+          <li><a href="#halls">影厅预约说明</a></li>
+          <li><a href="#visit">团体包场咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 超级影院 版权所有 · 页面信息以影城现场公告为准</span>
+      <span>超级影院 · 沉浸式观影体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  siteNav.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.id = 'emptyState';
+        empty.textContent = '暂时没有匹配该类型的影讯，换一个标签看看其他正在热映的影片。';
+        document.getElementById('programGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    resultCount.textContent = '共 ' + shown + ' 条影讯';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      toast('请输入关键词，例如：科幻、激光影厅、动画');
+      return;
+    }
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + (card.dataset.cat || '');
+      var match = text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    resultCount.textContent = '搜索「' + kw + '」找到 ' + found + ' 条影讯';
+    var empty = document.getElementById('emptyState');
+    if(found === 0 && !empty){
+      empty = document.createElement('div');
+      empty.className='empty';
+      empty.id='emptyState';
+      empty.textContent='没有找到与「' + kw + '」匹配的影讯，试试搜索“科幻”“动画”或“激光影厅”。';
+      document.getElementById('programGrid').appendChild(empty);
+    } else if(found > 0 && empty){
+      empty.remove();
+    }
+    document.getElementById('programs').scrollIntoView({behavior:'smooth', block:'start'});
+    toast('已为你筛选「' + kw + '」相关影讯');
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      activeFilter = 'all';
+      chips.forEach(function(c){ c.classList.toggle('active', c.dataset.filter === 'all'); });
+      applyFilter();
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      toast(liked ? '已为这部影片点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏片单' : '已从收藏片单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请输入有效的电子邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.style.color = '#3f6bd8';
+    formMsg.textContent = '订阅成功，排片与会员日活动开启时会发送提醒到 ' + v + '。';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注超级影院');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始渲染 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
