@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双石影院_双石影院官网_双石影院影讯排片</title>
+<meta name="description" content="双石影院官方网站，提供双石影院影讯、排片时间、影厅介绍、会员优惠与观影指南，了解双石影院最新上映影片与购票须知。">
+<meta name="keywords" content="双石影院,双石影院官网,双石影院影讯,双石影院排片,双石影院影城">
+<meta name="theme-color" content="#141A2E">
+<link rel="canonical" href="https://www.shuangshi-cinema.example/">
+<style>
+:root{
+  --brand:#1F3A93;
+  --brand-2:#2E5BD8;
+  --accent:#F4A027;
+  --accent-soft:#FFE7C2;
+  --ink:#141A2E;
+  --ink-2:#3A4460;
+  --muted:#6B7590;
+  --line:#D9DEEB;
+  --bg:#F6F8FC;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,46,.10);
+  --shadow-sm:0 4px 14px rgba(20,26,46,.08);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--ink-2);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--accent);color:#221A00;
+  padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(20,26,46,.92);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:62px;padding:.5rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:#fff;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:9px;padding:.35rem .6rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.site-nav ul{display:flex;gap:.25rem;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:#E6EBF8;
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:rgba(255,255,255,.13);color:#fff;text-decoration:none;}
+.site-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.site-nav a.is-active{background:var(--accent);color:#221A00;font-weight:700;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 78% -10%, rgba(46,91,216,.55), transparent 60%),
+    radial-gradient(700px 420px at 8% 110%, rgba(244,160,39,.30), transparent 60%),
+    linear-gradient(160deg,#0F1630 0%,#1B2547 55%,#253158 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 46px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(244,160,39,.16);border:1px solid rgba(244,160,39,.45);
+  color:var(--accent-soft);border-radius:999px;padding:.28rem .85rem;
+  font-size:.85rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3rem);color:#fff;margin-bottom:1rem;letter-spacing:.01em;}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{color:#CBD5EE;font-size:1.06rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#221A00;box-shadow:0 8px 22px rgba(244,160,39,.28);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none;}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:.5rem;}
+.hero-stats div{border-left:3px solid rgba(244,160,39,.65);padding-left:.85rem;}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2;}
+.hero-stats small{color:#9FB0D6;font-size:.82rem;}
+
+.hero-poster{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.18);
+  background:#0A1024;
+}
+.hero-poster img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1rem 1.2rem;background:linear-gradient(to top,rgba(6,10,24,.92),transparent);
+  font-size:.9rem;color:#DCE4F7;
+}
+
+/* ---------- Sections ---------- */
+section{padding:4rem 0;}
+.section-head{max-width:44em;margin-bottom:2.2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,2.4vw,2.05rem);margin-bottom:.6rem;}
+.section-head p{color:var(--muted);margin:0;}
+.bg-white{background:#fff;}
+.bg-tint{background:linear-gradient(180deg,#F6F8FC,#EEF2FB);}
+
+/* films */
+.film-controls{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.8rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+  background:#fff;margin-left:auto;min-width:240px;
+}
+.search-box input{
+  border:0;outline:0;font-family:inherit;font-size:.92rem;flex:1;color:var(--ink);background:transparent;
+  padding:.3rem 0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem;}
+
+.film-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5rem;
+}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.film-card:focus-within{outline:2px solid var(--brand-2);outline-offset:2px;}
+.film-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#DDE4F3;}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.film-card:hover .film-thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,46,.82);
+  color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.film-body h3{font-size:1.06rem;}
+.film-meta{font-size:.84rem;color:var(--muted);}
+.film-desc{font-size:.9rem;margin:0;color:var(--ink-2);}
+.film-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#221A00;font-weight:700;}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* halls */
+.hall-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}
+.hall-card{
+  background:#fff;border-radius:var(--radius);padding:1.6rem 1.4rem;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  transition:transform .22s,border-color .22s;
+}
+.hall-card:hover{transform:translateY(-4px);border-color:var(--brand-2);}
+.hall-card h3{font-size:1.12rem;margin-bottom:.4rem;}
+.hall-card .no{
+  display:inline-block;font-size:.78rem;color:var(--brand-2);font-weight:800;
+  letter-spacing:.1em;margin-bottom:.5rem;
+}
+.hall-card p{font-size:.92rem;margin:0;}
+.hall-spec{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem;}
+.hall-spec span{
+  background:#EEF2FB;color:var(--brand);border-radius:6px;
+  font-size:.78rem;padding:.16rem .55rem;
+}
+
+/* schedule */
+.schedule-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm);}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.93rem;}
+caption{text-align:left;padding:1rem 1.2rem;color:var(--ink);font-weight:700;font-size:1rem;}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#EEF2FB;color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.04em;}
+tbody tr:hover{background:#F8FAFF;}
+tbody tr:last-child td{border-bottom:0;}
+.time-pill{
+  display:inline-block;background:var(--brand);color:#fff;border-radius:8px;
+  font-size:.86rem;padding:.18rem .65rem;font-weight:700;letter-spacing:.02em;
+}
+.seat-free{color:#127A4B;font-weight:700;}
+.seat-few{color:#B26A00;font-weight:700;}
+.seat-full{color:#B73333;font-weight:700;}
+
+/* guide / FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.85rem;max-width:960px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;padding:1.05rem 1.25rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);text-align:left;
+}
+.faq-q:hover{background:#F7F9FF;}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq-q .arrow{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#EEF2FB;
+  color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:transform .22s;
+}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.25rem;
+}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.93rem;margin:0;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.5rem;}
+.news-item{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-item time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.03em;}
+.news-item h3{font-size:1.05rem;}
+.news-item p{font-size:.9rem;margin:0;}
+
+/* member strip */
+.member{
+  background:linear-gradient(135deg,#1B2547,#2B3A6B);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(20,26,46,.28);
+}
+.member h2{color:#fff;font-size:clamp(1.4rem,2.2vw,1.9rem);margin-bottom:.7rem;}
+.member p{color:#C7D3F0;margin-bottom:0;}
+.member-benefits{display:grid;gap:.7rem;}
+.member-benefits li{
+  display:flex;gap:.6rem;align-items:flex-start;color:#E4EBFB;font-size:.94rem;
+}
+.member-benefits li::before{
+  content:"★";color:var(--accent);flex:0 0 auto;font-size:.9rem;line-height:1.7;
+}
+
+/* subscribe */
+.subscribe-form{
+  display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;
+}
+.subscribe-form input{
+  flex:1;min-width:220px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.7rem 1.2rem;font-family:inherit;font-size:.94rem;
+  outline:0;
+}
+.subscribe-form input::placeholder{color:#B6C3E4;}
+.subscribe-form input:focus{border-color:var(--accent);background:rgba(255,255,255,.16);}
+.form-msg{font-size:.86rem;color:var(--accent-soft);min-height:1.3em;margin-top:.5rem;}
+
+/* footer */
+.site-footer{
+  background:#0F1630;color:#AEBBDC;padding:3.2rem 0 1.6rem;font-size:.9rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a{color:#AEBBDC;}
+.site-footer a:hover{color:#fff;}
+.footer-list li{margin-bottom:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8493B8;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.32);
+  transition:transform .3s ease;z-index:300;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(20,26,46,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .2s;z-index:200;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .hero-poster{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .member{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#141A2E;border-bottom:1px solid rgba(255,255,255,.12);
+    padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.7rem .8rem;}
+  section{padding:2.8rem 0;}
+  .hero h1{font-size:1.72rem;}
+  .hero-stats{gap:1.3rem;}
+  .search-box{margin-left:0;width:100%;}
+  .film-controls{flex-direction:column;align-items:stretch;}
+  .chip{text-align:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .member{padding:2rem 1.4rem;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem;}
+  .hero-actions .btn{width:100%;}
+  .film-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="双石影院首页">
+      <span class="logo-mark" aria-hidden="true">双</span>
+      双石影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films" class="is-active">放映影片</a></li>
+        <li><a href="#halls">影厅设施</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#member">会员服务</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">双石影院 · 城市观影新地标</span>
+        <h1 id="hero-title">双石影院，让每一场<strong>观影</strong>都成为<span>值得回味</span>的夜晚</h1>
+        <p class="lead">双石影院以专业放映品质、舒适座椅与细致服务，为影迷提供从热门大片到艺术佳片的多元选择。影讯实时更新、排片清晰透明，线上线下购票同样便捷，让您轻松安排每一次走进影院的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日排片</a>
+          <a class="btn btn-ghost" href="#films">浏览正在热映</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 个</strong><small>专业放映厅</small></div>
+          <div><strong>1,260 座</strong><small>舒适观影席位</small></div>
+          <div><strong>32 场</strong><small>日均放映场次</small></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70"
+             alt="双石影院放映厅内景，观众在柔和灯光下等待影片开场" loading="eager" width="1200" height="900">
+        <figcaption>双石影院主放映厅 · 4K 激光放映与沉浸式环绕声配置</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" class="bg-white" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Now Showing</span>
+        <h2 id="films-title">双石影院正在热映</h2>
+        <p>这一季的双石影院排片兼顾商业大片与口碑佳作。您可通过下方筛选快速定位类型，也可以直接搜索片名，查看每部影片的放映版本、时长与观众反馈。</p>
+      </div>
+
+      <div class="film-controls">
+        <button class="chip active" data-filter="all" type="button">全部影片</button>
+        <button class="chip" data-filter="科幻" type="button">科幻</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <div class="search-box">
+          <input id="filmSearch" type="search" placeholder="搜索片名或导演" aria-label="搜索影片">
+          <button id="filmSearchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 部影片正在双石影院上映。</p>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film-card" data-genre="科幻" data-title="星轨之上 星河 沈砚">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《星轨之上》科幻题材剧照，太空舱与星云" loading="lazy" width="800" height="500">
+            <span class="badge">IMAX 2D</span>
+          </div>
+          <div class="film-body">
+            <h3>星轨之上</h3>
+            <p class="film-meta">导演 沈砚 · 科幻 · 138 分钟 · 12 岁以上</p>
+            <p class="film-desc">一支深空考察队追踪神秘信号，在穿越星轨时重新理解出发的意义。双石影院为这部影片安排了巨幕版本。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="剧情" data-title="长街尽头 林知远 剧情">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《长街尽头》剧情片剧照，黄昏街道与行人" loading="lazy" width="800" height="500">
+            <span class="badge">2D 原声</span>
+          </div>
+          <div class="film-body">
+            <h3>长街尽头</h3>
+            <p class="film-meta">导演 林知远 · 剧情 · 121 分钟 · 全年龄</p>
+            <p class="film-desc">老街改造前的最后三个月，几户人家在告别中学会与过去和解。细腻克制的叙事，适合安静的观影时刻。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="动画" data-title="云鲸之旅 苏禾 动画">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70"
+                 alt="动画电影《云鲸之旅》剧照，云海与鲸鱼剪影" loading="lazy" width="800" height="500">
+            <span class="badge">亲子首选</span>
+          </div>
+          <div class="film-body">
+            <h3>云鲸之旅</h3>
+            <p class="film-meta">导演 苏禾 · 动画 · 98 分钟 · 全年龄</p>
+            <p class="film-desc">少年与一头会飞的鲸鱼穿过云层，寻找失落的灯塔。双石影院亲子场次提供更柔和的音量设置。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">211</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="悬疑" data-title="第七号来电 陆清 悬疑">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70"
+                 alt="悬疑片《第七号来电》剧照，暗调室内与复古电话" loading="lazy" width="800" height="500">
+            <span class="badge">2D 中字</span>
+          </div>
+          <div class="film-body">
+            <h3>第七号来电</h3>
+            <p class="film-meta">导演 陆清 · 悬疑 · 112 分钟 · 16 岁以上</p>
+            <p class="film-desc">一通深夜来电牵出二十年前的旧案，真相与记忆层层错位。双石影院提示：部分画面与音效较为强烈。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="剧情" data-title="海风记得 周亦 剧情">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="《海风记得》剧照，海边灯塔与晨雾" loading="lazy" width="800" height="500">
+            <span class="badge">艺术佳片</span>
+          </div>
+          <div class="film-body">
+            <h3>海风记得</h3>
+            <p class="film-meta">导演 周亦 · 剧情 · 105 分钟 · 全年龄</p>
+            <p class="film-desc">海边小镇的灯塔看守人，用一整个夏天记录潮汐与心事。摄影与配乐获多家影展提名。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">63</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="科幻" data-title="量子回声 何川 科幻">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70"
+                 alt="科幻片《量子回声》剧照，蓝色光效与实验室场景" loading="lazy" width="800" height="500">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="film-body">
+            <h3>量子回声</h3>
+            <p class="film-meta">导演 何川 · 科幻 · 126 分钟 · 12 岁以上</p>
+            <p class="film-desc">一次实验让工程师反复回到同一天，他发现每个选择都在改变另一个人的未来。双石影院提供杜比环绕声影厅放映。</p>
+            <div class="film-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-num">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" class="bg-tint" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Our Screens</span>
+        <h2 id="halls-title">双石影院的影厅与放映配置</h2>
+        <p>双石影院共设八个放映厅，覆盖巨幕、杜比全景声、亲子厅与精品小厅。不同厅型对应不同观影需求，购票时即可按影片与场次选择。</p>
+      </div>
+      <div class="hall-grid">
+        <article class="hall-card reveal">
+          <span class="no">HALL 01</span>
+          <h3>双石巨幕厅</h3>
+          <p>22 米宽银幕配合 4K 激光放映，画面亮度与层次稳定，适合科幻与动作大片。厅内采用阶梯式排座，后排视野无遮挡。</p>
+          <div class="hall-spec"><span>4K 激光</span><span>216 座</span><span>杜比全景声</span></div>
+        </article>
+        <article class="hall-card reveal">
+          <span class="no">HALL 02</span>
+          <h3>环绕声标准厅</h3>
+          <p>标准银幕比例与均衡声场布置，是双石影院日常排片的主力影厅，座椅间距舒适，长时间观影不易疲劳。</p>
+          <div class="hall-spec"><span>2K 数字</span><span>168 座</span><span>5.1 声道</span></div>
+        </article>
+        <article class="hall-card reveal">
+          <span class="no">HALL 03</span>
+          <h3>亲子动画厅</h3>
+          <p>专为家庭观众设计，音量与灯光经过柔化处理，配备儿童增高坐垫与家庭连座，观影间隙有独立休息区。</p>
+          <div class="hall-spec"><span>柔光护眼</span><span>120 座</span><span>家庭连座</span></div>
+        </article>
+        <article class="hall-card reveal">
+          <span class="no">HALL 04</span>
+          <h3>精品艺术小厅</h3>
+          <p>八十座上下的小空间，适合艺术片、点映与影迷沙龙。双石影院常在此厅安排映后交流与主创见面活动。</p>
+          <div class="hall-spec"><span>84 座</span><span>影迷沙龙</span><span>映后交流</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="bg-white" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Today's Showtimes</span>
+        <h2 id="schedule-title">今日排片与余票参考</h2>
+        <p>以下为双石影院当日主要场次安排。余票状态会随窗口与线上购票实时变化，建议提前二十分钟到店取票入场。</p>
+      </div>
+      <div class="schedule-wrap reveal">
+        <table>
+          <caption>双石影院当日排片表（时间以影城现场公告为准）</caption>
+          <thead>
+            <tr>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">开场时间</th>
+              <th scope="col">版本</th>
+              <th scope="col">余票参考</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>星轨之上</td><td>双石巨幕厅</td>
+              <td><span class="time-pill">10:20</span></td><td>IMAX 2D 中字</td>
+              <td class="seat-free">余票充足</td>
+            </tr>
+            <tr>
+              <td>云鲸之旅</td><td>亲子动画厅</td>
+              <td><span class="time-pill">11:05</span></td><td>2D 国语</td>
+              <td class="seat-few">余票较少</td>
+            </tr>
+            <tr>
+              <td>长街尽头</td><td>精品艺术小厅</td>
+              <td><span class="time-pill">13:40</span></td><td>2D 原声</td>
+              <td class="seat-free">余票充足</td>
+            </tr>
+            <tr>
+              <td>第七号来电</td><td>环绕声标准厅</td>
+              <td><span class="time-pill">15:15</span></td><td>2D 中字</td>
+              <td class="seat-full">本场售罄</td>
+            </tr>
+            <tr>
+              <td>量子回声</td><td>环绕声标准厅</td>
+              <td><span class="time-pill">17:30</span></td><td>4K 修复</td>
+              <td class="seat-few">余票较少</td>
+            </tr>
+            <tr>
+              <td>海风记得</td><td>精品艺术小厅</td>
+              <td><span class="time-pill">19:00</span></td><td>2D 原声</td>
+              <td class="seat-free">余票充足</td>
+            </tr>
+            <tr>
+              <td>星轨之上</td><td>双石巨幕厅</td>
+              <td><span class="time-pill">20:45</span></td><td>IMAX 2D 中字</td>
+              <td class="seat-few">余票较少</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="bg-tint" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Cinema News</span>
+        <h2 id="news-title">双石影院影讯与活动动态</h2>
+        <p>关于双石影院的最新放映计划、会员权益调整、影迷活动与设备升级信息，都会在这里第一时间发布，方便您安排观影行程。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item reveal">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>双石影院冬季公益场次开放预约</h3>
+          <p>本月起双石影院每周三上午推出公益观影场，面向社区与长者群体开放，可提前一周在服务台登记预约，凭有效证件领取观影凭证。</p>
+        </article>
+        <article class="news-item reveal">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>精品艺术小厅完成声学调校</h3>
+          <p>双石影院对艺术小厅进行声学吸音与扬声器角度调校，低频控制与对白清晰度进一步提升，更适合艺术片与纪录片的细腻表达。</p>
+        </article>
+        <article class="news-item reveal">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>影迷沙龙：从剧本到银幕的旅程</h3>
+          <p>双石影院联合本地电影爱好者社群举办影迷沙龙，邀请编剧分享创作与拍摄中的取舍，活动结束设有自由问答与交流环节。</p>
+        </article>
+        <article class="news-item reveal">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>亲子场次增加儿童增高坐垫</h3>
+          <p>为提升家庭观影体验，双石影院亲子动画厅新增儿童增高坐垫与防滑踏板，家长可在入场时向工作人员领取，用完自动消毒归位。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE + FAQ -->
+  <section id="guide" class="bg-white" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Viewing Guide</span>
+        <h2 id="guide-title">观影指南与常见问题</h2>
+        <p>第一次来双石影院的观众，常会关心取票、退改签、儿童选座与停车等问题。下面整理了最常被问到的内容，帮助您更从容地安排观影。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            在双石影院线上购票后如何取票入场？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>购票成功后凭订单二维码即可在自助取票机快速打印纸质票，也可直接使用电子票二维码在检票口扫码入场。若遇设备异常，请凭订单信息到服务台由工作人员协助核验。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            双石影院可以改签或退票吗？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>开场前一定时间内可在购票渠道申请改签或退票，具体时限与手续费以购票页面的规则说明为准。特惠场次、包场及活动场次可能不支持退改，购票前请留意提示。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            带儿童观影需要购票吗？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>双石影院实行一人一座制，儿童占座需正常购票。部分影片对年龄有观影提示，请在选座前查看影片标注的适龄范围，分级提示较严格的场次谢绝未成年观众入场。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            影厅内可以外带餐食吗？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>影厅内可以携带影院售卖区购买的爆米花与饮品，为避免影响他人及设备安全，气味浓重的餐食与带壳坚果不建议带入。观影过程中请将手机调至静音，避免使用发光屏幕。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            双石影院附近停车是否方便？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>影城所在商业体设有地下停车场，观影观众凭当日票根可在服务台办理停车优惠。周末晚场人流集中，建议提前到场或选择公共交通出行，避免错过开场。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何查询双石影院最新影讯？
+            <span class="arrow" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            <p>本页面的放映影片与今日排片会同步更新，您也可以前往影城服务台或加入观众通知渠道，获取新片点映、会员日与映后活动信息。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section id="member" aria-labelledby="member-title">
+    <div class="wrap">
+      <div class="member reveal">
+        <div>
+          <h2 id="member-title">加入双石影院会员，观影更从容</h2>
+          <p>注册双石影院会员后，可享受选座优先、会员日专享价与积分兑换。我们还会定期发送新片提醒与点映邀请，让您不错过每一部想看的电影。</p>
+          <form class="subscribe-form" id="subscribeForm" novalidate>
+            <input id="emailInput" type="email" placeholder="填写常用邮箱接收双石影院影讯" aria-label="邮箱地址">
+            <button class="btn btn-primary" type="submit">订阅影讯</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <ul class="member-benefits">
+          <li>会员日指定场次享专属票价，双石影院购票积分翻倍。</li>
+          <li>巨幕厅与艺术小厅提前一天开放会员选座。</li>
+          <li>生日当月可兑换一张免费爆米花券，凭会员码领取。</li>
+          <li>优先参与双石影院影迷沙龙与主创映后交流活动。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>双石影院</h3>
+          <p>双石影院坚持把放映品质与观影体验放在第一位，从设备维护到服务细节，努力让每一次到场都值得期待。</p>
+        </div>
+        <div>
+          <h3>快速导航</h3>
+          <ul class="footer-list">
+            <li><a href="#films">正在热映</a></li>
+            <li><a href="#halls">影厅设施</a></li>
+            <li><a href="#schedule">今日排片</a></li>
+            <li><a href="#guide">观影指南</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>观众服务</h3>
+          <ul class="footer-list">
+            <li><a href="#member">会员权益</a></li>
+            <li><a href="#news">影讯动态</a></li>
+            <li><a href="#guide">退改签说明</a></li>
+            <li><a href="#guide">儿童观影提示</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>到店信息</h3>
+          <ul class="footer-list">
+            <li>营业时间：周一至周日 09:30—24:00</li>
+            <li>服务台：一层大厅东侧</li>
+            <li>团体包场请提前预约</li>
+            <li>大客流时建议线上选座</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 双石影院 版权所有</span>
+        <span>双石影院影讯 · 排片 · 观影服务</span>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Active nav by scroll ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Film filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('filmSearchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var filmGrid = document.getElementById('filmGrid');
+  var activeFilter = 'all';
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty-state';
+  emptyEl.textContent = '没有找到匹配的影片，换个片名或切换类型试试。';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var genre = card.dataset.genre || '';
+      var title = (card.dataset.title || card.querySelector('h3').textContent).toLowerCase();
+      var matchGenre = activeFilter === 'all' || genre === activeFilter;
+      var matchKw = kw === '' || title.indexOf(kw) !== -1;
+      var visible = matchGenre && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!emptyEl.parentNode) filmGrid.appendChild(emptyEl);
+    }else if(emptyEl.parentNode){
+      emptyEl.parentNode.removeChild(emptyEl);
+    }
+    var parts = [];
+    if(activeFilter !== 'all') parts.push('类型「' + activeFilter + '」');
+    if(kw !== '') parts.push('关键词「' + searchInput.value.trim() + '」');
+    resultNote.textContent = parts.length
+      ? '双石影院当前筛选' + parts.join('、') + '，共 ' + shown + ' 部影片。'
+      : '共 ' + shown + ' 部影片正在双石影院上映。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- Like / Save ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = liked ? val + 1 : val - 1;
+      showToast(liked ? '已标记为想看' : '已取消想看');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该影片' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      formMsg.style.color = '#FFC9AE';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，双石影院的新片与活动提醒将发送至该邮箱。';
+    formMsg.style.color = '#FFE7C2';
+    emailInput.value = '';
+    showToast('已成功订阅双石影院影讯');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.15});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "双石影院",
+  "description": "双石影院官方网站，提供双石影院影讯、排片时间、影厅介绍、会员优惠与观影指南。",
+  "url": "https://www.shuangshi-cinema.example/",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "openingHours": "Mo-Su 09:30-24:00",
+  "numberOfScreens": 8,
+  "priceRange": "￥￥",
+  "areaServed": "本地城市",
+  "sameAs": ["https://www.shuangshi-cinema.example/"]
+}
+</script>
+</body>
+  </html>
